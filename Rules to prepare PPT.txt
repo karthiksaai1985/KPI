@@ -63,3 +63,6 @@ Rules to prepare PPT:-
 15. Remove highlight colour in Test Execution % column data.
 
 16. Update as 0% in UAT DRE column when SIT Approach = "Parallel SIT & UAT" & UAT DRE column = "Not Released".
+
+17. Footer update as below: 
+SIT DD: R > 2 | A 1–2 | G ≤ 1 defects per req  ·  UAT DRE: R > 5% | A 4–5% | G ≤ 3%  ·  PRD DRE: R > 3% | A 2–3% | G ≤ 1%
